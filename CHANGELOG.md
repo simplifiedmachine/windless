@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3 (versionCode 14)
+- Fix crash on launch introduced in 2.1 (a startup colour value was passed the wrong type, so Android rejected the app)
+- Package ID is now com.simplifiedmachine.windless
+- Build now runs a register type check before packaging
+
 ## 2.2 (versionCode 13)
 - Renamed to **Windless** ("like a lamp in a windless place", Bhagavad Gita 6.19) with a new lamp-on-still-water icon
 - Play Store listing kit updated

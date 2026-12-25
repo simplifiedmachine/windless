@@ -33,4 +33,4 @@ This writes `out/windless-<version>.apk` (sideload) and `out/windless-<version>.
 Keep `release.p12` **out of git** and backed up in two safe places. Every update must be signed with the same key (or, on Play, the same upload key).
 
 ## Downloads
-The latest signed APK is in `dist/` (e.g. `dist/windless-2.2.apk`). Open it on an Android phone to install.
+The latest signed APK is in `dist/` (e.g. `dist/windless-2.3.apk`). Open it on an Android phone to install.

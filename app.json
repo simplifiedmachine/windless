@@ -1,8 +1,8 @@
 {
   "package": "com.simplifiedmachine.windless",
   "label": "Windless",
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "colors": {
     "statusLight": "ff1d4537",
     "bgLight": "fff6f7f2",
