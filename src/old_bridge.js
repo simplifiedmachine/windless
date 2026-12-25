@@ -5,7 +5,7 @@ function paintRem(){const r=remState();
  $("#rTime").value=p2(r.h)+":"+p2(r.m);
  $("#rState").textContent=r.on?"On, every day at "+new Date(2000,0,1,r.h,r.m).toLocaleTimeString([], {hour:"numeric",minute:"2-digit"}):"Off";
  $("#rBtn").textContent=r.on?"Turn off":"Turn on";$("#rBtn").classList.toggle("ghost",r.on);
- $("#rNote").textContent=r.on?"If nothing arrives, allow notifications for Still Water in your phone's settings.":"";}
+ $("#rNote").textContent=r.on?"If nothing arrives, allow notifications for Windless in your phone's settings.":"";}
 function pushDays(){if(!A)return;const d=new Date();for(let i=0;i<60;i++){const it=res(plan(d)),c=CH[taoI(d)];try{A.setDay(key(d),it.kind==="tao"?it.lab+". "+it.t+".":it.lab+": "+it.t+". "+(c[4]||"Tao chapter "+c[0])+".")}catch(e){}d.setDate(d.getDate()+1)}}
 $("#rTime").addEventListener("change",()=>{const r=remState();if(r&&r.on){const [h,m]=$("#rTime").value.split(":").map(Number);A.setReminder(h,m);paintRem()}});
 function syncBar(){try{if(!A||typeof A.setBar!=="function")return;const m=getComputedStyle($(".top")).backgroundColor.match(/\d+/g);if(m)A.setBar((255<<24)|(m[0]<<16)|(m[1]<<8)|(+m[2]))}catch(e){}}

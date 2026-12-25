@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2 (versionCode 13)
+- Renamed to **Windless** ("like a lamp in a windless place", Bhagavad Gita 6.19) with a new lamp-on-still-water icon
+- Play Store listing kit updated
+
 ## 2.1 (versionCode 12)
 - Targets Android 16 (API 36) for Google Play
 - Asks for notification permission when you turn on the reminder

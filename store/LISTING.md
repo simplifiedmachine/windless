@@ -1,8 +1,8 @@
-# Still Water: Google Play listing kit
+# Windless: Google Play listing kit
 
 ## App details
-- **App name** (30 chars max): Still Water: Gita, Tao & Zen
-- **Package name:** com.stillwater.app
+- **App name** (30 chars max): Windless: Gita, Tao & Zen
+- **Package name:** com.stillwater.app (hidden from users; kept so the Play version can update the copy already on your phone)
 - **Category:** Health & Fitness (alternative: Lifestyle)
 - **Tags:** Meditation, Mindfulness
 - **Contains ads:** No
@@ -13,7 +13,7 @@
 Daily wisdom from the Gita, Tao and Zen, with guided meditation. Fully offline.
 
 ## Full description (4,000 chars max)
-Still Water is a quiet daily practice drawn from three of the world's great contemplative traditions: the Bhagavad Gita, the Tao Te Ching and Zen.
+Windless is a quiet daily practice drawn from three of the world's great contemplative traditions: the Bhagavad Gita, the Tao Te Ching and Zen.
 
 Each day you get one reading in plain, modern language. With it comes a traditional story that brings the idea to life, a short explanation of what it means, one small thing to practice that day and a question to reflect on.
 
@@ -29,12 +29,15 @@ WHAT'S INSIDE
 • A daily reminder at the time you choose
 • Light and dark themes
 
+"Like a lamp in a windless place, the steady mind does not flicker." (Bhagavad Gita 6.19)
+
 PRIVATE BY DESIGN
 Everything runs on your phone. No account, no ads, no tracking, and no data leaves your device. Your journal stays with you.
 
 A note on the texts: the readings are plain-language renderings and retellings written for this app, not formal translations.
 
-## Release notes (v2.1)
+## Release notes (v2.2)
+- New name: Windless (formerly Still Water) and a new icon
 - Updated for Android 16
 - Reminders now ask for notification permission when you turn them on
 - Improved layout around the status bar and navigation bar

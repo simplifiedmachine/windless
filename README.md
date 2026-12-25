@@ -1,4 +1,6 @@
-# Still Water
+# Windless
+
+*Formerly "Still Water". The Android package ID stays `com.stillwater.app` so updates install over existing copies.*
 
 An offline Android app for a daily contemplative practice drawn from the Bhagavad Gita, the Tao Te Ching and Zen. It has readings with traditional stories, guided meditations in a recorded voice, breathing, a sit timer, soundscapes, a journal and daily reminders.
 
@@ -18,7 +20,7 @@ Requirements: Python 3, a JDK (for `jarsigner`, `keytool`, `java`), `zip`/`unzip
 ```bash
 KEYSTORE=/secure/place/release.p12 KEY_ALIAS=stillwater KEY_PASS=... ./build.sh
 ```
-This writes `out/still-water-<version>.apk` (sideload) and `out/still-water-<version>.aab` (upload to Play).
+This writes `out/windless-<version>.apk` (sideload) and `out/windless-<version>.aab` (upload to Play).
 
 ## Releasing a new version
 1. Make the change.

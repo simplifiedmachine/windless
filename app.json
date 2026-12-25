@@ -1,8 +1,8 @@
 {
   "package": "com.stillwater.app",
-  "label": "Still Water",
-  "versionCode": 12,
-  "versionName": "2.1",
+  "label": "Windless",
+  "versionCode": 13,
+  "versionName": "2.2",
   "colors": {
     "statusLight": "ff1d4537",
     "bgLight": "fff6f7f2",
