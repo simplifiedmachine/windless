@@ -2,7 +2,7 @@
 
 ## App details
 - **App name** (30 chars max): Windless: Gita, Tao & Zen
-- **Package name:** com.stillwater.app (hidden from users; kept so the Play version can update the copy already on your phone)
+- **Package name:** com.simplifiedmachine.windless (hidden from users; kept so the Play version can update the copy already on your phone)
 - **Category:** Health & Fitness (alternative: Lifestyle)
 - **Tags:** Meditation, Mindfulness
 - **Contains ads:** No

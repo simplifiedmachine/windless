@@ -1,6 +1,6 @@
 # Windless
 
-*Formerly "Still Water". The Android package ID stays `com.stillwater.app` so updates install over existing copies.*
+*Formerly "Still Water". The Android package ID stays `com.simplifiedmachine.windless` so updates install over existing copies.*
 
 An offline Android app for a daily contemplative practice drawn from the Bhagavad Gita, the Tao Te Ching and Zen. It has readings with traditional stories, guided meditations in a recorded voice, breathing, a sit timer, soundscapes, a journal and daily reminders.
 
