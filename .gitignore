@@ -1,0 +1,8 @@
+# Signing keys: never commit
+*.p12
+*.jks
+*.keystore
+out/
+__pycache__/
+*.pyc
+*.unsigned

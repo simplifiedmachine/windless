@@ -1,0 +1,12 @@
+{
+  "package": "com.stillwater.app",
+  "label": "Still Water",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "colors": {
+    "statusLight": "ff1d4537",
+    "bgLight": "fff6f7f2",
+    "bgDark": "ff1c1c1a",
+    "notification": "ff2d6450"
+  }
+}
