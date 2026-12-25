@@ -7,8 +7,11 @@ cd "$(dirname "$0")"
 V=$(python3 -c "import json;print(json.load(open('app.json'))['versionName'])")
 mkdir -p out
 APP_CONFIG=app.json python3 android/build.py out/app.apk app android/icon.png
-cp out/app.apk.unsigned out/windless-$V.apk
-jarsigner -keystore "$KEYSTORE" -storepass "$KEY_PASS" -sigalg SHA256withRSA -digestalg SHA-256 out/windless-$V.apk "$KEY_ALIAS" >/dev/null
-jarsigner -verify out/windless-$V.apk | head -1
 android/make_aab.sh out/app.apk.unsigned out/windless-$V.aab "$KEYSTORE" "$KEY_ALIAS" "$KEY_PASS"
-echo "Built out/windless-$V.apk and out/windless-$V.aab"
+# Sideload APK: built from the bundle the same way Google Play does (aligned, APK Signature Scheme v2/v3).
+# Apps targeting Android 11+ will not install with v1 (jar) signing alone.
+rm -f out/windless-$V.apks
+java -jar "${BUNDLETOOL:-/home/claude/tools/bundletool.jar}" build-apks --bundle=out/windless-$V.aab --output=out/windless-$V.apks --mode=universal \
+  --aapt2="${AAPT2:-/home/claude/tools/bt/linux/aapt2}" --ks="$KEYSTORE" --ks-pass=pass:"$KEY_PASS" --ks-key-alias="$KEY_ALIAS" --key-pass=pass:"$KEY_PASS"
+unzip -p out/windless-$V.apks universal.apk > out/windless-$V.apk && rm out/windless-$V.apks
+echo "Built out/windless-$V.apk (sideload) and out/windless-$V.aab (Google Play)"
